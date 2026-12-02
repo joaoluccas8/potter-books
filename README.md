@@ -1,16 +1,33 @@
-# React + Vite
+# Catálogo de Livros — Harry Potter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido para a disciplina Frontend Frameworks.
 
-Currently, two official plugins are available:
+## Funcionalidades
+- Buscar livros da saga Harry Potter.
+- Exibir título e ano de publicação.
+- Consultar detalhes dos livros.
+- Exibir capa, descrição e número de páginas.
+- Tratamento de erros e carregamento.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologias
+- React
+- JavaScript
+- JSX
+- CSS
+- Vite
+- Fetch API
 
-## React Compiler
+## API
+PotterAPI: https://potterapi-fedeperin.vercel.app/pt/books
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Como executar
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Aluno
+João Lucas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Repositório
+https://github.com/joaoluccas8/potter-books
