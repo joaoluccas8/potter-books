@@ -1,0 +1,75 @@
+.books {
+  list-style: none;
+  padding: 0;
+}
+
+.books li {
+  margin-bottom: 12px;
+}
+
+.book-item {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #6d5725;
+  border-radius: 8px;
+  background: #303030;
+  color: #f5e6c8;
+  cursor: pointer;
+  text-align: left;
+}
+
+.book-item:hover {
+  background: #49402b;
+}
+
+.book-card {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.book-card img {
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.book-card div {
+  flex: 1;
+  min-width: 150px;
+}
+
+.error {
+  color: #ff7777;
+  text-align: center;
+}
+
+.search-button {
+  display: block;
+  margin: 0 auto 40px;
+  padding: 12px 28px;
+  background: #d4af37;
+  color: #171717;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-button:hover {
+  background: #e6c451;
+}
+
+.search-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
