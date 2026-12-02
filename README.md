@@ -27,7 +27,8 @@ npm run dev
 ```
 
 ## Aluno
-João Lucas
+Nome: João Lucas Silverio de Santana
+Matricula: 01808112
 
 ## Repositório
 https://github.com/joaoluccas8/potter-books
